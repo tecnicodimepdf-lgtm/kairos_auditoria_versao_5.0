@@ -1,0 +1,823 @@
+# Logs limpos pelo usuário em 23/08/2026, 09:53:22
+23/08/2026, 09:53:22
+INFO
+Operação: Limpeza de Logs
+Detalhes: O arquivo de logs de utilização e histórico de auditoria foram limpos pelo painel.
+# Comentário técnico: Logs anteriores de acessos e operações foram reiniciados.
+------------------------------------------------------------
+23/08/2026, 09:53:32
+SUCESSO
+Operação: Remoção de Base de Exemplo
+Detalhes: Base de exemplo removida com sucesso. Aplicação alterada para Modo REAL.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 09:53:32
+SUCESSO
+Operação: Remoção de Base de Exemplo
+Detalhes: Mecanismo de remoção da base de exemplo acionado pelo usuário.
+# Comentário técnico: Todos os dados simulados foram excluídos de db.json. Aplicação definida exclusivamente para Modo REAL.
+------------------------------------------------------------
+23/08/2026, 20:20:36
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 0 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:21:17
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:21:27
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:21:30
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:21:39
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:21:47
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:21:51
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:24:12
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:24:13
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:25:07
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:29:05
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:33:42
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 0 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:33:58
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:34:03
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:34:09
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:34:16
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:37:12
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 0 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:37:29
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:37:33
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:41:27
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:41:29
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:41:37
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:41:42
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:42:58
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:43:03
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:43:07
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:44:25
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 0 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:44:35
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:44:40
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:44:43
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:56:58
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 0 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:57:10
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:57:25
+SUCESSO
+Operação: Troca de Senha Obrigatória
+Detalhes: Troca de senha inicial realizada com sucesso para o Usuário Master (tecnicodimepdf@gmail.com). Acesso liberado à aplicação. IP: 127.0.0.1
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:58:05
+SUCESSO
+Operação: Multiempresa
+Detalhes: Atualizada empresa "RED COMERCIAL DE CALÇADOS" na integração REST.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:58:05
+SUCESSO
+Operação: Gestão Multiempresa
+Detalhes: Empresa RED COMERCIAL DE CALÇADOS (CNPJ: 10.722.889/0001-74) atualizada com sucesso.
+# Comentário técnico: Realizado por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+23/08/2026, 20:58:09
+SUCESSO
+Operação: Configurações
+Detalhes: Configurações da integração REST salvas com sucesso: CNPJ 10.722.889/0001-74
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+23/08/2026, 20:58:09
+SUCESSO
+Operação: Salvar Configurações
+Detalhes: Configurações de conexão REST salvas com sucesso no sistema. CNPJ/Identificador: 10.722.889/0001-74
+# Comentário técnico: Salvo por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+23/08/2026, 20:58:09
+INICIO
+Operação: Sincronização
+Detalhes: Iniciando sincronização real dos dados com CNPJ/CPF 10.722.889/0001-74
+# Comentário técnico: A sincronização irá limpar a base demo, carregar os colaboradores ativos e importar as marcações dos últimos 30 dias.
+------------------------------------------------------------
+23/08/2026, 20:58:46
+SUCESSO
+Operação: Sincronização
+Detalhes: Sincronização concluída com sucesso para o CNPJ/CPF 10.722.889/0001-74. PERÍODO: 32 dias (2026-07-22 a 2026-08-23). TOTAL DE PESSOAS: 4837. TOTAL DE MARCAÇÕES: 53019.
+# Comentário técnico: Todos os colaboradores e marcações de ponto coletados foram analisados e processados pelo motor de auditoria trabalhista CLT/MTE.
+------------------------------------------------------------
+23/08/2026, 20:58:49
+SUCESSO
+Operação: Sincronização
+Detalhes: Sincronização bem-sucedida com CNPJ 10.722.889/0001-74. 53019 registros coletados.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+25/08/2026, 10:07:11
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 1 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+25/08/2026, 10:08:12
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+25/08/2026, 11:49:27
+INICIO
+Operação: Sincronização
+Detalhes: Iniciando sincronização real dos dados com CNPJ/CPF 10.722.889/0001-74
+# Comentário técnico: A sincronização irá limpar a base demo, carregar os colaboradores ativos e importar as marcações dos últimos 30 dias.
+------------------------------------------------------------
+25/08/2026, 11:50:20
+SUCESSO
+Operação: Sincronização
+Detalhes: Sincronização concluída com sucesso para o CNPJ/CPF 10.722.889/0001-74. PERÍODO: 32 dias (2026-07-24 a 2026-08-25). TOTAL DE PESSOAS: 4837. TOTAL DE MARCAÇÕES: 51958.
+# Comentário técnico: Todos os colaboradores e marcações de ponto coletados foram analisados e processados pelo motor de auditoria trabalhista CLT/MTE.
+------------------------------------------------------------
+25/08/2026, 11:50:27
+SUCESSO
+Operação: Sincronização
+Detalhes: Sincronização bem-sucedida com CNPJ 10.722.889/0001-74. 51958 registros coletados.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+24/09/2026, 18:18:53
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 0 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+24/09/2026, 18:19:24
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Tentativa de login malsucedida para e-mail inexistente: suporte@dfcontrol.com.br
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+24/09/2026, 18:20:09
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Tentativa de login malsucedida para e-mail inexistente: suporte@dfcontrol.com.br
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+24/09/2026, 18:20:45
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 0 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+24/09/2026, 18:20:51
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Tentativa de login malsucedida para e-mail inexistente: test@example.com
+# Comentário técnico: Usuário: Sistema | IP: 203.0.113.195
+------------------------------------------------------------
+25/09/2026, 10:18:38
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 0 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 10:18:46
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 169.254.169.126
+------------------------------------------------------------
+25/09/2026, 10:18:49
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: Sistema | IP: 169.254.169.126
+------------------------------------------------------------
+25/09/2026, 11:12:12
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 2 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:12:34
+SUCESSO
+Operação: Multiempresa
+Detalhes: Empresa ativa alterada para "Empresa Um LTDA" (CNPJ: 11.111.111/0001-11).
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:12:34
+SUCESSO
+Operação: Alteração de Empresa Ativa
+Detalhes: Empresa ativa da integração REST alterada para Empresa Um LTDA (CNPJ 11.111.111/0001-11). Dados anteriores isolados.
+# Comentário técnico: Operação realizada por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+25/09/2026, 11:12:46
+SUCESSO
+Operação: Multiempresa
+Detalhes: Empresa ativa alterada para "Empresa Dois LTDA" (CNPJ: 22.222.222/0001-22).
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:12:46
+SUCESSO
+Operação: Alteração de Empresa Ativa
+Detalhes: Empresa ativa da integração REST alterada para Empresa Dois LTDA (CNPJ 22.222.222/0001-22). Dados anteriores isolados.
+# Comentário técnico: Operação realizada por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+25/09/2026, 11:13:25
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 1 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:42:26
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 1 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:42:56
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Multiempresa
+Detalhes: Adicionada empresa "Alpha Logistica LTDA" na integração REST.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Gestão Multiempresa
+Detalhes: Empresa Alpha Logistica LTDA (CNPJ: 11.222.333/0001-44) adicionada com sucesso.
+# Comentário técnico: Realizado por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Multiempresa
+Detalhes: Adicionada empresa "Beta Distribuidora S.A." na integração REST.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Gestão Multiempresa
+Detalhes: Empresa Beta Distribuidora S.A. (CNPJ: 55.666.777/0001-88) adicionada com sucesso.
+# Comentário técnico: Realizado por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Multiempresa
+Detalhes: Empresa ativa alterada para "Alpha Logistica LTDA" (CNPJ: 11.222.333/0001-44).
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Alteração de Empresa Ativa
+Detalhes: Empresa ativa da integração REST alterada para Alpha Logistica LTDA (CNPJ 11.222.333/0001-44).
+# Comentário técnico: Operação realizada por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Multiempresa
+Detalhes: Empresa ativa alterada para "Beta Distribuidora S.A." (CNPJ: 55.666.777/0001-88).
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Alteração de Empresa Ativa
+Detalhes: Empresa ativa da integração REST alterada para Beta Distribuidora S.A. (CNPJ 55.666.777/0001-88).
+# Comentário técnico: Operação realizada por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Multiempresa
+Detalhes: Empresa ID emp_alpha removida da lista da integração REST.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Exclusão de Empresa REST
+Detalhes: Empresa ID emp_alpha foi removida da configuração multiempresa.
+# Comentário técnico: Excluída por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Multiempresa
+Detalhes: Empresa ID emp_beta removida da lista da integração REST.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+25/09/2026, 11:43:27
+SUCESSO
+Operação: Exclusão de Empresa REST
+Detalhes: Empresa ID emp_beta foi removida da configuração multiempresa.
+# Comentário técnico: Excluída por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+26/09/2026, 10:18:51
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 2 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+26/09/2026, 10:19:47
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Senha incorreta para o usuário: tecnicodimepdf@gmail.com. Tentativas: 0/5
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+26/09/2026, 10:19:51
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+26/09/2026, 10:20:09
+SUCESSO
+Operação: Troca de Senha de Usuário
+Detalhes: Definição de nova senha realizada com sucesso para o usuário (tecnicodimepdf@gmail.com). Acesso liberado à aplicação. IP: 127.0.0.1
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+26/09/2026, 10:20:43
+SUCESSO
+Operação: Multiempresa
+Detalhes: Atualizada empresa "RED COM DE CALÇADOS LTDA" na integração REST.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+26/09/2026, 10:20:43
+SUCESSO
+Operação: Gestão Multiempresa
+Detalhes: Empresa RED COM DE CALÇADOS LTDA (CNPJ: 10.722.889/0001-74) atualizada com sucesso.
+# Comentário técnico: Realizado por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+26/09/2026, 10:20:47
+SUCESSO
+Operação: Configurações
+Detalhes: Configurações da integração REST salvas com sucesso: CNPJ 10.722.889/0001-74
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+26/09/2026, 10:20:47
+SUCESSO
+Operação: Salvar Configurações
+Detalhes: Configurações de conexão REST salvas com sucesso no sistema. CNPJ/Identificador: 10.722.889/0001-74
+# Comentário técnico: Salvo por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+26/09/2026, 10:20:47
+INICIO
+Operação: Sincronização
+Detalhes: Iniciando sincronização real dos dados com CNPJ/CPF 10.722.889/0001-74
+# Comentário técnico: A sincronização irá limpar a base demo, carregar os colaboradores ativos e importar as marcações dos últimos 30 dias.
+------------------------------------------------------------
+26/09/2026, 10:21:21
+SUCESSO
+Operação: Sincronização
+Detalhes: Sincronização concluída com sucesso para o CNPJ/CPF 10.722.889/0001-74. PERÍODO: 32 dias (2026-08-25 a 2026-09-26). TOTAL DE PESSOAS: 4864. TOTAL DE MARCAÇÕES: 48356.
+# Comentário técnico: Todos os colaboradores e marcações de ponto coletados foram analisados e processados pelo motor de auditoria trabalhista CLT/MTE.
+------------------------------------------------------------
+26/09/2026, 10:21:24
+SUCESSO
+Operação: Sincronização
+Detalhes: Sincronização bem-sucedida com CNPJ 10.722.889/0001-74. 48356 registros coletados.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+26/09/2026, 17:59:06
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 3 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+26/09/2026, 18:03:23
+INICIO
+Operação: Sincronização
+Detalhes: Iniciando sincronização real dos dados com CNPJ/CPF 10.722.889/0001-74
+# Comentário técnico: A sincronização irá limpar a base demo, carregar os colaboradores ativos e importar as marcações dos últimos 30 dias.
+------------------------------------------------------------
+26/09/2026, 18:03:51
+SUCESSO
+Operação: Sincronização
+Detalhes: Sincronização concluída com sucesso para o CNPJ/CPF 10.722.889/0001-74. PERÍODO: 32 dias (2026-08-25 a 2026-09-26). TOTAL DE PESSOAS: 4864. TOTAL DE MARCAÇÕES: 49460.
+# Comentário técnico: Todos os colaboradores e marcações de ponto coletados foram analisados e processados pelo motor de auditoria trabalhista CLT/MTE.
+------------------------------------------------------------
+26/09/2026, 18:03:54
+SUCESSO
+Operação: Sincronização
+Detalhes: Sincronização bem-sucedida com CNPJ 10.722.889/0001-74. 49460 registros coletados.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:04:38
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 3 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:05:13
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:06:34
+SUCESSO
+Operação: Multiempresa
+Detalhes: Adicionada empresa "NARA VEICULOS LTDA" na integração REST.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:06:34
+SUCESSO
+Operação: Gestão Multiempresa
+Detalhes: Empresa NARA VEICULOS LTDA (CNPJ: 37.120.466/0001-30) adicionada com sucesso.
+# Comentário técnico: Realizado por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+28/11/2026, 16:07:13
+SUCESSO
+Operação: Multiempresa
+Detalhes: Adicionada empresa "REZGATTE CONFECCAO E COMERCIO DE ROUPAS E ACESSORIOS EIRELI" na integração REST.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:07:13
+SUCESSO
+Operação: Gestão Multiempresa
+Detalhes: Empresa REZGATTE CONFECCAO E COMERCIO DE ROUPAS E ACESSORIOS EIRELI (CNPJ: 03.737.263/0001-76) adicionada com sucesso.
+# Comentário técnico: Realizado por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+28/11/2026, 16:07:20
+SUCESSO
+Operação: Multiempresa
+Detalhes: Empresa ativa alterada para "REZGATTE CONFECCAO E COMERCIO DE ROUPAS E ACESSORIOS EIRELI" (CNPJ: 03.737.263/0001-76).
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:07:20
+SUCESSO
+Operação: Alteração de Empresa Ativa
+Detalhes: Empresa ativa da integração REST alterada para REZGATTE CONFECCAO E COMERCIO DE ROUPAS E ACESSORIOS EIRELI (CNPJ 03.737.263/0001-76).
+# Comentário técnico: Operação realizada por tecnicodimepdf@gmail.com.
+------------------------------------------------------------
+28/11/2026, 16:07:22
+SUCESSO
+Operação: Remoção de Base de Exemplo
+Detalhes: Base de exemplo removida com sucesso. Aplicação alterada para Modo REAL.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:07:22
+SUCESSO
+Operação: Remoção de Base de Exemplo
+Detalhes: Mecanismo de remoção da base de exemplo acionado pelo usuário.
+# Comentário técnico: Todos os dados simulados foram excluídos de db.json. Aplicação definida exclusivamente para Modo REAL.
+------------------------------------------------------------
+28/11/2026, 16:08:28
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:09:18
+SUCESSO
+Operação: Criação de Usuário
+Detalhes: Novo usuário cadastrado por tecnicodimepdf@gmail.com: ax@polyelle.com.br (Perfil: Administrador)
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:09:25
+SUCESSO
+Operação: Desconexão em Massa
+Detalhes: Todas as sessões ativas foram encerradas pelo usuário Master (tecnicodimepdf@gmail.com).
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:10:20
+SUCESSO
+Operação: Alteração de Perfil
+Detalhes: Alteração do Perfil "Administrador". Responsável: tecnicodimepdf@gmail.com (Renato Santos). Permissões adicionadas: [evidencias_visualizar]. Permissões removidas: [admin_acesso_total, configuracao_visualizar, configuracao_rest_api, configuracao_logs, configuracao_atualizar, configuracao_multiempresa, painel_master_acesso, painel_master_usuarios, painel_master_perfis, painel_master_permissoes, painel_master_backup, painel_master_logs, painel_master_stats, painel_master_configuracoes, painel_master_administracao, painel_master_auditoria, painel_master_empresa, painel_master_seguranca, usuarios_criar, usuarios_editar, usuarios_excluir, usuarios_bloquear, usuarios_ativar, usuarios_reset_senha, usuarios_alterar_perfil, perfis_criar, perfis_editar, perfis_excluir, perfis_clonar, logs_visualizar, logs_exportar].
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:10:23
+SUCESSO
+Operação: Logout
+Detalhes: Usuário efetuou logout: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:10:26
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:10:36
+SUCESSO
+Operação: Logout
+Detalhes: Usuário efetuou logout: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:10:47
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:10:58
+SUCESSO
+Operação: Atualização de Parâmetros REST
+Detalhes: Parâmetros de Integração REST e Empresa atualizados via edição de usuário (az@polyelle.com.br). CNPJ: 03.737.263/0001-76
+# Comentário técnico: Atualizado por tecnicodimepdf@gmail.com
+------------------------------------------------------------
+28/11/2026, 16:10:58
+SUCESSO
+Operação: Alteração de Perfil de Usuário
+Detalhes: Perfil do usuário az@polyelle.com.br alterado de Administrador para Administrador por tecnicodimepdf@gmail.com.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:10:58
+SUCESSO
+Operação: Alteração de Usuário
+Detalhes: Usuário editado por tecnicodimepdf@gmail.com: az@polyelle.com.br
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:11:07
+SUCESSO
+Operação: Atualização de Parâmetros REST
+Detalhes: Parâmetros de Integração REST e Empresa atualizados via edição de usuário (az@polyelle.com.br). CNPJ: 03.737.263/0001-76
+# Comentário técnico: Atualizado por tecnicodimepdf@gmail.com
+------------------------------------------------------------
+28/11/2026, 16:11:07
+SUCESSO
+Operação: Alteração de Perfil de Usuário
+Detalhes: Perfil do usuário az@polyelle.com.br alterado de Administrador para Administrador por tecnicodimepdf@gmail.com.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:11:07
+SUCESSO
+Operação: Alteração de Usuário
+Detalhes: Usuário editado por tecnicodimepdf@gmail.com: az@polyelle.com.br
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:11:13
+SUCESSO
+Operação: Logout
+Detalhes: Usuário efetuou logout: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:11:15
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: az@polyelle.com.br
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:11:27
+SUCESSO
+Operação: Logout
+Detalhes: Usuário efetuou logout: az@polyelle.com.br
+# Comentário técnico: Usuário: az@polyelle.com.br | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:11:32
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:12:28
+SUCESSO
+Operação: Alteração de Perfil
+Detalhes: Alteração do Perfil "Administrador". Responsável: tecnicodimepdf@gmail.com (Renato Santos). Permissões adicionadas: [nenhuma]. Permissões removidas: [configuracao_empresa].
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:12:30
+SUCESSO
+Operação: Logout
+Detalhes: Usuário efetuou logout: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:12:36
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: az@polyelle.com.br
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:14:04
+SUCESSO
+Operação: Inicialização
+Detalhes: O servidor Dimep Cloud foi iniciado. 1 sessões recuperadas da base persistente.
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:14:16
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:14:28
+SUCESSO
+Operação: Alteração de Status
+Detalhes: Status do usuário az@polyelle.com.br alterado de ATIVO para BLOQUEADO por tecnicodimepdf@gmail.com.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:14:34
+SUCESSO
+Operação: Alteração de Status
+Detalhes: Status do usuário az@polyelle.com.br alterado de BLOQUEADO para ATIVO por tecnicodimepdf@gmail.com.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:14:35
+SUCESSO
+Operação: Alteração de Status
+Detalhes: Status do usuário az@polyelle.com.br alterado de ATIVO para BLOQUEADO por tecnicodimepdf@gmail.com.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:14:41
+SUCESSO
+Operação: Logout
+Detalhes: Usuário efetuou logout: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:14:45
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Tentativa de login em conta bloqueada permanentemente: az@polyelle.com.br
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:14:48
+FALHA
+Operação: Falha de Autenticação
+Detalhes: Tentativa de login em conta bloqueada permanentemente: az@polyelle.com.br
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:14:53
+SUCESSO
+Operação: Login
+Detalhes: Usuário logado com sucesso: tecnicodimepdf@gmail.com
+# Comentário técnico: Usuário: Sistema | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:14:58
+SUCESSO
+Operação: Alteração de Status
+Detalhes: Status do usuário az@polyelle.com.br alterado de BLOQUEADO para ATIVO por tecnicodimepdf@gmail.com.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:15:21
+INICIO
+Operação: Sincronização
+Detalhes: Iniciando sincronização real dos dados com CNPJ/CPF 03.737.263/0001-76
+# Comentário técnico: A sincronização irá limpar a base demo, carregar os colaboradores ativos e importar as marcações dos últimos 30 dias.
+------------------------------------------------------------
+28/11/2026, 16:15:24
+SUCESSO
+Operação: Sincronização
+Detalhes: Sincronização concluída com sucesso para o CNPJ/CPF 03.737.263/0001-76. PERÍODO: 32 dias (2026-10-27 a 2026-11-28). TOTAL DE PESSOAS: 105. TOTAL DE MARCAÇÕES: 2912.
+# Comentário técnico: Todos os colaboradores e marcações de ponto coletados foram analisados e processados pelo motor de auditoria trabalhista CLT/MTE.
+------------------------------------------------------------
+28/11/2026, 16:15:24
+SUCESSO
+Operação: Sincronização
+Detalhes: Sincronização bem-sucedida com CNPJ 03.737.263/0001-76. 2912 registros coletados.
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:15:45
+SUCESSO
+Operação: Exportação de Relatório (PDF)
+Detalhes: Relatório 'Relatório Geral de Auditoria Trabalhista (CLT)' gerado por Renato Santos (tecnicodimepdf@gmail.com). Período: Período Vigente (Últimos 30 Dias). Registros exportados: 430. Data/Hora: 28/11/2026, 16:15:45
+# Comentário técnico: Usuário: tecnicodimepdf@gmail.com | IP: 127.0.0.1
+------------------------------------------------------------
+28/11/2026, 16:15:45
+INFO
+Operação: Exportação de Relatório PDF
+Detalhes: Emissão do relatório 'Relatório Geral de Auditoria Trabalhista (CLT)' em formato PDF
+# Comentário técnico: Usuário emissor: Renato Santos (tecnicodimepdf@gmail.com) | Período: Período Vigente (Últimos 30 Dias) | Qtd Registros: 430 | Data/Hora: 28/11/2026, 16:15:45
+------------------------------------------------------------
