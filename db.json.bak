@@ -1,0 +1,551 @@
+{
+  "config": {
+    "host": "https://www.dimepkairos.com.br",
+    "identifier": "10.722.889/0001-74",
+    "key": "2a8789c6-4306-4ab2-a68c-dacea9b9e457",
+    "periodoPadrao": "last_30_days",
+    "agendamentoSinc": "manual",
+    "appMode": "REAL",
+    "isCleanSetup": true,
+    "setupCompleted": false,
+    "isDemoActive": false,
+    "masterInactivityTimeoutExempt": true,
+    "companyId": 0,
+    "companyCode": 0,
+    "nomeEmpresaConectada": "RED COM DE CALÇADOS LTDA",
+    "sessionTimeoutMinutes": 30,
+    "heartbeatIntervalMinutes": 5,
+    "empresasRest": [
+      {
+        "id": "temp_1",
+        "cnpj": "10.722.889/0001-74",
+        "key": "2a8789c6-4306-4ab2-a68c-dacea9b9e457",
+        "razaoSocial": "RED COM DE CALÇADOS LTDA",
+        "ativa": true
+      }
+    ],
+    "dataUltimaSincronizacao": "2026-12-09T12:29:25.082Z",
+    "migracoesExecutadas": [
+      "permissao_evidencias_visualizar_v1"
+    ],
+    "isDemoCleared": true,
+    "parametrosAuditoria": {
+      "maxDiasSemFolga": 5
+    },
+    "hostDimep": "https://test-persistence.dimep.com.br"
+  },
+  "empresas": [],
+  "funcionarios": [],
+  "marcacoes": [],
+  "jornadas": [],
+  "ocorrencias": [],
+  "syncLogs": [
+    {
+      "dataHora": "2026-12-09T16:23:49.679Z",
+      "status": "SUCESSO",
+      "detalhes": "Base de exemplo/dados locais removidos com sucesso. Aplicação em Modo REAL aguardando sincronização oficial.",
+      "registrosColetados": 0,
+      "id": "log_1796833429679_yv3j0"
+    },
+    {
+      "dataHora": "2026-12-09T12:29:23.817Z",
+      "status": "SUCESSO",
+      "detalhes": "Sincronização bem sucedida! 5036 colaboradores e 58536 batidas de ponto importados e analisados pelo motor CLT.",
+      "registrosColetados": 58536,
+      "id": "log_1796819363817_3tiap"
+    },
+    {
+      "dataHora": "2026-12-09T12:28:43.882Z",
+      "status": "EM_ANDAMENTO",
+      "detalhes": "Iniciando coleta incremental e motor de cálculo trabalhista...",
+      "registrosColetados": 0,
+      "id": "log_1796819323882_toaz3"
+    },
+    {
+      "dataHora": "2026-12-09T12:28:07.654Z",
+      "status": "SUCESSO",
+      "detalhes": "Base de exemplo/dados locais removidos com sucesso. Aplicação em Modo REAL aguardando sincronização oficial.",
+      "registrosColetados": 0,
+      "id": "log_1796819287654_cqnmj"
+    },
+    {
+      "dataHora": "2026-12-09T02:04:38.675Z",
+      "status": "SUCESSO",
+      "detalhes": "Sincronização bem sucedida! 5036 colaboradores e 60394 batidas de ponto importados e analisados pelo motor CLT.",
+      "registrosColetados": 60394,
+      "id": "log_1796781878676_cbb0m"
+    },
+    {
+      "dataHora": "2026-12-09T02:04:03.337Z",
+      "status": "EM_ANDAMENTO",
+      "detalhes": "Iniciando coleta incremental e motor de cálculo trabalhista...",
+      "registrosColetados": 0,
+      "id": "log_1796781843337_9rict"
+    }
+  ],
+  "users": [
+    {
+      "id": "user_master_auto",
+      "nomeCompleto": "Renato Santos",
+      "email": "tecnicodimepdf@gmail.com",
+      "salt": "31758cca947e9a2f689aa7e12baab87a",
+      "passwordHash": "$2b$10$wmCIzdI0m8I7ApvRL/LjCuAyXGG0NNxMkPKl4Wx0FN3hj/zkW9JEK",
+      "key": "2a8789c6-4306-4ab2-a68c-dacea9b9e457",
+      "identifier": "10.722.889/0001-74",
+      "empresa": "RED COM DE CALÇADOS LTDA",
+      "dataCadastro": "2026-12-09T01:54:42.043Z",
+      "dataUltimaAlteracao": "2026-12-09T01:57:51.261Z",
+      "dataUltimoAcesso": "2026-12-09T16:23:58.702Z",
+      "status": "ATIVO",
+      "perfilAcesso": "Master",
+      "criadorEmail": "Sistema",
+      "precisaTrocarSenha": false,
+      "tentativasLogin": 0,
+      "bloqueadoAte": null,
+      "perguntasSeguranca": [
+        {
+          "pergunta": "Qual o e-mail oficial de cadastro corporativo do usuário?",
+          "respostaHash": "55742ccee3b591e3632bec3b2261064107cd1aac1ed040662b160ef6a027b492"
+        },
+        {
+          "pergunta": "Qual a Razão Social ou Nome da Empresa vinculada?",
+          "respostaHash": "07f4f119070cfdefd7d05457cd1350545945a5d62a088f3d948a71fd28117785"
+        },
+        {
+          "pergunta": "Qual o CNPJ/CPF cadastrado sem pontuação?",
+          "respostaHash": "9c9f57efe04f8f5a65b699db1c777238d5876b44cef240654c749dd09e1790ef"
+        }
+      ],
+      "forcarTrocaSenha": false
+    },
+    {
+      "id": "user_1796833475982",
+      "nomeCompleto": "Rapharl",
+      "email": "az@polyelle.com.br",
+      "salt": "a6d6738c4985ee0bebad6c048f17d56e",
+      "passwordHash": "$2b$10$lzquIIsbKgZfeXTEQZnOp.6Z3v.ABYE6CHC67R5rr2rworh3v1diC",
+      "key": "2a8789c6-4306-4ab2-a68c-dacea9b9e457",
+      "identifier": "10.722.889/0001-74",
+      "empresa": "RED COM DE CALÇADOS LTDA",
+      "dataCadastro": "2026-12-09T16:24:36.089Z",
+      "dataUltimaAlteracao": "2026-12-09T16:24:36.089Z",
+      "dataUltimoAcesso": null,
+      "status": "ATIVO",
+      "perfilAcesso": "Administrador",
+      "criadorEmail": "tecnicodimepdf@gmail.com",
+      "perguntasSeguranca": [
+        {
+          "pergunta": "Qual o nome da sua mãe?",
+          "respostaHash": "d3f57725c39b77e6d0b0e1266241c22829d6d67467915a9dec23a3bdaf5e8290"
+        },
+        {
+          "pergunta": "Qual o nome do seu pai?",
+          "respostaHash": "d3f57725c39b77e6d0b0e1266241c22829d6d67467915a9dec23a3bdaf5e8290"
+        },
+        {
+          "pergunta": "Qual foi seu primeiro emprego?",
+          "respostaHash": "d3f57725c39b77e6d0b0e1266241c22829d6d67467915a9dec23a3bdaf5e8290"
+        }
+      ],
+      "tentativasLogin": 0,
+      "bloqueadoAte": null,
+      "precisaTrocarSenha": false,
+      "forcarTrocaSenha": false,
+      "sincronizarAoEntrar": true
+    }
+  ],
+  "profiles": [
+    {
+      "id": "prof_master",
+      "nome": "Master",
+      "descricao": "Acesso total e irrestrito ao sistema.",
+      "permissoes": [
+        "admin_acesso_total"
+      ],
+      "dataCriacao": "2026-09-24T21:18:53.555Z",
+      "dataUltimaAlteracao": "2026-09-24T21:18:53.555Z",
+      "criadorEmail": "Sistema",
+      "status": "ATIVO"
+    },
+    {
+      "id": "prof_admin",
+      "nome": "Administrador",
+      "descricao": "Acesso administrativo e operacional amplo.",
+      "permissoes": [
+        "admin_acesso_total",
+        "login_acesso",
+        "login_recuperacao",
+        "login_alteracao_senha",
+        "dashboard_executivo_visualizar",
+        "dashboard_executivo_filtros",
+        "dashboard_executivo_expandir_graficos",
+        "dashboard_executivo_exportar",
+        "dashboard_executivo_atalhos",
+        "dashboard_rh_visualizar",
+        "dashboard_rh_filtros",
+        "dashboard_rh_relatorios",
+        "dashboard_rh_navegar",
+        "dashboard_gerencial_visualizar",
+        "dashboard_gerencial_filtros",
+        "dashboard_gerencial_exportar",
+        "auditoria_visualizar",
+        "auditoria_filtrar",
+        "auditoria_executar",
+        "auditoria_exportar_csv",
+        "auditoria_gerar_pdf",
+        "auditoria_imprimir",
+        "auditoria_agrupar_departamento",
+        "auditoria_detalhes",
+        "funcionarios_visualizar",
+        "funcionarios_consultar",
+        "funcionarios_ativos",
+        "funcionarios_desligados",
+        "funcionarios_exportar",
+        "funcionarios_historico",
+        "funcionarios_pesquisa",
+        "funcionarios_gerar_relatorios",
+        "configuracao_visualizar",
+        "configuracao_empresa",
+        "configuracao_sincronizar",
+        "configuracao_rest_api",
+        "configuracao_logs",
+        "configuracao_atualizar",
+        "configuracao_editar",
+        "configuracao_multiempresa",
+        "relatorios_visualizar",
+        "relatorios_auditoria_pessoa",
+        "relatorios_auditoria_departamento",
+        "relatorios_auditoria_geral",
+        "relatorios_resumo_executivo",
+        "relatorios_ocorrencias",
+        "relatorios_gerar_pdf",
+        "relatorios_gerar_csv",
+        "relatorios_exportar_dados",
+        "painel_master_acesso",
+        "painel_master_usuarios",
+        "painel_master_perfis",
+        "painel_master_permissoes",
+        "painel_master_backup",
+        "painel_master_logs",
+        "painel_master_stats",
+        "painel_master_configuracoes",
+        "painel_master_administracao",
+        "painel_master_auditoria",
+        "painel_master_empresa",
+        "painel_master_seguranca",
+        "usuarios_criar",
+        "usuarios_editar",
+        "usuarios_excluir",
+        "usuarios_bloquear",
+        "usuarios_ativar",
+        "usuarios_reset_senha",
+        "usuarios_alterar_perfil",
+        "perfis_criar",
+        "perfis_editar",
+        "perfis_excluir",
+        "perfis_clonar",
+        "logs_visualizar",
+        "logs_exportar"
+      ],
+      "dataCriacao": "2026-09-24T21:18:53.555Z",
+      "dataUltimaAlteracao": "2026-09-24T21:18:53.555Z",
+      "criadorEmail": "Sistema",
+      "status": "ATIVO"
+    },
+    {
+      "id": "prof_supervisor",
+      "nome": "Supervisor",
+      "descricao": "Gestão de auditorias, relatórios e colaboradores.",
+      "permissoes": [
+        "login_acesso",
+        "login_recuperacao",
+        "login_alteracao_senha",
+        "dashboard_executivo_visualizar",
+        "dashboard_executivo_filtros",
+        "dashboard_executivo_expandir_graficos",
+        "dashboard_executivo_exportar",
+        "dashboard_executivo_atalhos",
+        "dashboard_rh_visualizar",
+        "dashboard_rh_filtros",
+        "dashboard_rh_relatorios",
+        "dashboard_rh_navegar",
+        "dashboard_gerencial_visualizar",
+        "dashboard_gerencial_filtros",
+        "dashboard_gerencial_exportar",
+        "auditoria_visualizar",
+        "auditoria_filtrar",
+        "auditoria_executar",
+        "auditoria_exportar_csv",
+        "auditoria_gerar_pdf",
+        "auditoria_imprimir",
+        "auditoria_agrupar_departamento",
+        "auditoria_detalhes",
+        "funcionarios_visualizar",
+        "funcionarios_consultar",
+        "funcionarios_ativos",
+        "funcionarios_desligados",
+        "funcionarios_exportar",
+        "funcionarios_historico",
+        "funcionarios_pesquisa",
+        "funcionarios_gerar_relatorios",
+        "relatorios_visualizar",
+        "relatorios_auditoria_pessoa",
+        "relatorios_auditoria_departamento",
+        "relatorios_auditoria_geral",
+        "relatorios_resumo_executivo",
+        "relatorios_ocorrencias",
+        "relatorios_gerar_pdf",
+        "relatorios_gerar_csv",
+        "relatorios_exportar_dados",
+        "configuracao_visualizar",
+        "configuracao_empresa",
+        "configuracao_sincronizar",
+        "configuracao_logs",
+        "evidencias_visualizar"
+      ],
+      "dataCriacao": "2026-09-24T21:18:53.555Z",
+      "dataUltimaAlteracao": "2026-09-24T21:18:53.555Z",
+      "criadorEmail": "Sistema",
+      "status": "ATIVO"
+    },
+    {
+      "id": "prof_consulta",
+      "nome": "Consulta",
+      "descricao": "Acesso exclusivamente de leitura e consulta.",
+      "permissoes": [
+        "login_acesso",
+        "login_recuperacao",
+        "login_alteracao_senha",
+        "dashboard_executivo_visualizar",
+        "dashboard_executivo_filtros",
+        "dashboard_executivo_expandir_graficos",
+        "dashboard_executivo_atalhos",
+        "dashboard_rh_visualizar",
+        "dashboard_rh_filtros",
+        "dashboard_rh_navegar",
+        "dashboard_gerencial_visualizar",
+        "dashboard_gerencial_filtros",
+        "auditoria_visualizar",
+        "auditoria_filtrar",
+        "auditoria_imprimir",
+        "auditoria_agrupar_departamento",
+        "auditoria_detalhes",
+        "funcionarios_visualizar",
+        "funcionarios_consultar",
+        "funcionarios_ativos",
+        "funcionarios_pesquisa",
+        "funcionarios_historico",
+        "relatorios_visualizar",
+        "relatorios_auditoria_pessoa",
+        "relatorios_auditoria_departamento",
+        "relatorios_auditoria_geral",
+        "relatorios_resumo_executivo",
+        "relatorios_ocorrencias",
+        "configuracao_visualizar",
+        "configuracao_empresa",
+        "evidencias_visualizar"
+      ],
+      "dataCriacao": "2026-09-24T21:18:53.555Z",
+      "dataUltimaAlteracao": "2026-09-24T21:18:53.555Z",
+      "criadorEmail": "Sistema",
+      "status": "ATIVO"
+    },
+    {
+      "id": "prof_operacional",
+      "nome": "Operacional",
+      "descricao": "Operações de sincronização e monitoramento.",
+      "permissoes": [
+        "login_acesso",
+        "login_recuperacao",
+        "login_alteracao_senha",
+        "dashboard_executivo_visualizar",
+        "dashboard_executivo_atalhos",
+        "funcionarios_visualizar",
+        "funcionarios_consultar",
+        "funcionarios_ativos",
+        "funcionarios_pesquisa",
+        "configuracao_visualizar",
+        "configuracao_empresa",
+        "configuracao_sincronizar",
+        "configuracao_logs",
+        "auditoria_visualizar",
+        "auditoria_executar",
+        "evidencias_visualizar"
+      ],
+      "dataCriacao": "2026-09-24T21:18:53.555Z",
+      "dataUltimaAlteracao": "2026-09-24T21:18:53.555Z",
+      "criadorEmail": "Sistema",
+      "status": "ATIVO"
+    }
+  ],
+  "activityLogs": [
+    {
+      "usuario": "tecnicodimepdf@gmail.com",
+      "dataHora": "2026-12-09T16:24:50.379Z",
+      "ip": "127.0.0.1",
+      "operacao": "Multiempresa",
+      "modulo": "configuracao",
+      "detalhes": "Empresa ID temp_2 removida da lista da integração REST.",
+      "id": "act_1796833490379_lqdnd"
+    },
+    {
+      "usuario": "tecnicodimepdf@gmail.com",
+      "dataHora": "2026-12-09T16:24:36.093Z",
+      "ip": "127.0.0.1",
+      "operacao": "Criação de Usuário",
+      "modulo": "usuarios",
+      "detalhes": "Novo usuário cadastrado por tecnicodimepdf@gmail.com: az@polyelle.com.br (Perfil: Administrador)",
+      "id": "act_1796833476093_x1mdy"
+    },
+    {
+      "usuario": "Sistema",
+      "dataHora": "2026-12-09T16:23:58.709Z",
+      "ip": "127.0.0.1",
+      "operacao": "Login",
+      "modulo": "seguranca",
+      "detalhes": "Usuário logado com sucesso: tecnicodimepdf@gmail.com",
+      "id": "act_1796833438709_pw537"
+    },
+    {
+      "usuario": "tecnicodimepdf@gmail.com",
+      "dataHora": "2026-12-09T16:23:49.683Z",
+      "ip": "127.0.0.1",
+      "operacao": "Remoção de Base de Exemplo",
+      "modulo": "configuracao",
+      "detalhes": "Base de exemplo removida com sucesso. Aplicação alterada para Modo REAL.",
+      "id": "act_1796833429683_0g8g3"
+    },
+    {
+      "usuario": "tecnicodimepdf@gmail.com",
+      "dataHora": "2026-12-09T12:29:25.749Z",
+      "ip": "127.0.0.1",
+      "operacao": "Sincronização",
+      "modulo": "configuracao",
+      "detalhes": "Sincronização bem-sucedida com CNPJ 10.722.889/0001-74. 58536 registros coletados.",
+      "id": "act_1796819365750_2efxq"
+    },
+    {
+      "usuario": "Sistema",
+      "dataHora": "2026-12-09T12:28:36.684Z",
+      "ip": "127.0.0.1",
+      "operacao": "Login",
+      "modulo": "seguranca",
+      "detalhes": "Usuário logado com sucesso: tecnicodimepdf@gmail.com",
+      "id": "act_1796819316684_p49jm"
+    },
+    {
+      "usuario": "tecnicodimepdf@gmail.com",
+      "dataHora": "2026-12-09T12:28:07.657Z",
+      "ip": "127.0.0.1",
+      "operacao": "Remoção de Base de Exemplo",
+      "modulo": "configuracao",
+      "detalhes": "Base de exemplo removida com sucesso. Aplicação alterada para Modo REAL.",
+      "id": "act_1796819287657_spvoc"
+    },
+    {
+      "usuario": "Sistema",
+      "dataHora": "2026-12-09T12:27:26.368Z",
+      "ip": "127.0.0.1",
+      "operacao": "Inicialização",
+      "modulo": "sistema",
+      "detalhes": "O servidor Dimep Cloud foi iniciado. 2 sessões recuperadas da base persistente.",
+      "id": "act_1796819246368_7p2ze"
+    },
+    {
+      "usuario": "tecnicodimepdf@gmail.com",
+      "dataHora": "2026-12-09T02:04:41.405Z",
+      "ip": "127.0.0.1",
+      "operacao": "Sincronização",
+      "modulo": "configuracao",
+      "detalhes": "Sincronização bem-sucedida com CNPJ 10.722.889/0001-74. 60394 registros coletados.",
+      "id": "act_1796781881405_vy80i"
+    },
+    {
+      "usuario": "tecnicodimepdf@gmail.com",
+      "dataHora": "2026-12-09T02:04:03.292Z",
+      "ip": "127.0.0.1",
+      "operacao": "Configurações",
+      "modulo": "configuracao",
+      "detalhes": "Configurações da integração REST salvas com sucesso: CNPJ 10.722.889/0001-74",
+      "id": "act_1796781843292_7dk5b"
+    }
+  ],
+  "usageStats": {
+    "totalAcessos": 2,
+    "modulosAcessados": {
+      "configuracao": 6,
+      "sistema": 1,
+      "seguranca": 2,
+      "usuarios": 1
+    },
+    "horariosUtilizacao": {
+      "13": 4,
+      "23": 2,
+      "09": 4
+    },
+    "relatoriosGerados": 0,
+    "exportacoesRealizadas": 0
+  },
+  "activeSessions": [
+    {
+      "sessionId": "sid_5a4b9d64a22f6c9a",
+      "token": "sess_a6368e8355520c8de331425402899d89",
+      "userId": "user_master_auto",
+      "userEmail": "tecnicodimepdf@gmail.com",
+      "nomeCompleto": "Renato Santos",
+      "empresa": "RED COM DE CALÇADOS LTDA",
+      "perfilAcesso": "Master",
+      "loginTime": "2026-12-09T01:57:35.491Z",
+      "lastActivityTime": "2026-12-09T02:03:40.935Z",
+      "lastActivityMs": 1796781820935,
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "status": "ATIVA"
+    },
+    {
+      "sessionId": "sid_02109c83395e5f82",
+      "token": "sess_de66690474fe463be5e3f4d72066c26d",
+      "userId": "user_master_auto",
+      "userEmail": "tecnicodimepdf@gmail.com",
+      "nomeCompleto": "Renato Santos",
+      "empresa": "RED COM DE CALÇADOS LTDA",
+      "perfilAcesso": "Master",
+      "loginTime": "2026-12-09T02:03:50.974Z",
+      "lastActivityTime": "2026-12-09T12:28:07.657Z",
+      "lastActivityMs": 1796819287657,
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "status": "ATIVA"
+    },
+    {
+      "sessionId": "sid_4720a7bbb1fd1659",
+      "token": "sess_53d43b3d4f4b022c27a0cdd956b32e4a",
+      "userId": "user_master_auto",
+      "userEmail": "tecnicodimepdf@gmail.com",
+      "nomeCompleto": "Renato Santos",
+      "empresa": "RED COM DE CALÇADOS LTDA",
+      "perfilAcesso": "Master",
+      "loginTime": "2026-12-09T12:28:36.681Z",
+      "lastActivityTime": "2026-12-09T16:23:49.682Z",
+      "lastActivityMs": 1796833429682,
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "status": "ATIVA"
+    },
+    {
+      "sessionId": "sid_e435dcf6eda08bd3",
+      "token": "sess_d4ad03b1d5c95de62cc8ec27d26cf601",
+      "userId": "user_master_auto",
+      "userEmail": "tecnicodimepdf@gmail.com",
+      "nomeCompleto": "Renato Santos",
+      "empresa": "RED COM DE CALÇADOS LTDA",
+      "perfilAcesso": "Master",
+      "loginTime": "2026-12-09T16:23:58.706Z",
+      "lastActivityTime": "2026-12-09T16:24:50.379Z",
+      "lastActivityMs": 1796833490379,
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "status": "ATIVA"
+    }
+  ]
+}

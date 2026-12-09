@@ -1,0 +1,26 @@
+{
+  "id": "job_test_preservacao",
+  "status": "CONCLUIDO",
+  "mensagemStatus": "Processamento concluído em 0.0s com 0 evidências destacadas por linhas.",
+  "arquivoOriginalPath": "/app/applet/tmp/test_evidencias/teste_preservacao.pdf",
+  "arquivoEvidenciadoPath": "/app/applet/data/evidencias/output/evidenciado_teste_preservacao_1790427663042.pdf",
+  "estatisticas": {
+    "totalPaginas": 2,
+    "paginasProcessadas": 2,
+    "paginasComErro": 0,
+    "listaPaginasComErro": [],
+    "ocorrenciasAnalisadas": 0,
+    "evidenciasLocalizadas": 0,
+    "evidenciasNaoLocalizadas": 0,
+    "necessitamRevisaoManual": 0,
+    "porcentagemConclusao": 100,
+    "tempoProcessamentoMs": 10,
+    "dataProcessamento": "2026-09-26T13:01:03.036Z",
+    "arquivoOriginalNome": "teste_preservacao.pdf",
+    "tamanhoArquivoBytes": 1473
+  },
+  "itens": [],
+  "coresUtilizadas": [],
+  "criadoEm": "2026-09-26T13:01:03.036Z",
+  "atualizadoEm": "2026-09-26T13:01:03.045Z"
+}

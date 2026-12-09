@@ -1,0 +1,64 @@
+{
+  "id": "debug_job",
+  "status": "CONCLUIDO",
+  "mensagemStatus": "Processamento concluído em 1.0s com 1 evidências localizadas.",
+  "arquivoOriginalPath": "tmp/test.pdf",
+  "arquivoEvidenciadoPath": "/app/applet/data/evidencias/output/evidenciado_test_1790300491977.pdf",
+  "estatisticas": {
+    "totalPaginas": 1,
+    "paginasProcessadas": 1,
+    "paginasComErro": 0,
+    "listaPaginasComErro": [],
+    "ocorrenciasAnalisadas": 1,
+    "evidenciasLocalizadas": 1,
+    "evidenciasNaoLocalizadas": 0,
+    "necessitamRevisaoManual": 0,
+    "porcentagemConclusao": 100,
+    "tempoProcessamentoMs": 1047,
+    "dataProcessamento": "2026-09-25T01:41:31.903Z",
+    "arquivoOriginalNome": "test.pdf",
+    "tamanhoArquivoBytes": 1033
+  },
+  "itens": [
+    {
+      "ocorrenciaId": "oc_1",
+      "funcionarioId": "f1",
+      "funcionarioNome": "Carlos Eduardo Santos",
+      "data": "2026-08-10",
+      "tipo": "INTERJORNADA_INSUFICIENTE",
+      "descricaoOriginal": "Interjornada inferior a 11 horas entre 10/08/2026",
+      "status": "LOCALIZADA",
+      "paginaDetectada": 1,
+      "textoDetectado": "Data: 10/08/2026 08:00 12:00 13:00 18:00 ",
+      "boundingBoxes": [
+        {
+          "pagina": 1,
+          "x": 50,
+          "y": 730,
+          "largura": 155.12400000000002,
+          "altura": 9,
+          "textoEncontrado": "10/08/2026 08:00 12:00 13:00 18:00"
+        }
+      ],
+      "corUtilizada": {
+        "nome": "Verde",
+        "hex": "#16a34a",
+        "rgb": [
+          0.086,
+          0.639,
+          0.29
+        ]
+      }
+    }
+  ],
+  "coresUtilizadas": [
+    {
+      "tipo": "INTERJORNADA_INSUFICIENTE",
+      "label": "Interjornada",
+      "corNome": "Verde",
+      "hex": "#16a34a"
+    }
+  ],
+  "criadoEm": "2026-09-25T01:41:31.903Z",
+  "atualizadoEm": "2026-09-25T01:41:31.991Z"
+}
